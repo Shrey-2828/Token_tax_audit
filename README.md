@@ -1,4 +1,4 @@
-# Tokenizer Tax Audit — Chapter 2
+# Tokenizer Tax Audit
 
 ## Task Overview
 This project audits token efficiency and cost implications across 4 languages (**English, Hindi, Gujarati, Tamil**) using 5 different modern tokenizers. The goal is to measure and analyze the "token tax" that non-Latin script languages incur when deployed in LLM applications.
@@ -11,38 +11,51 @@ tasks\
 ├── data\
 │   └── tokenizer_audit_results.json     ← Raw JSON audit results
 ├── report\
-│   └── tokenizer_audit_report.md        ← Full analysis report
+│   └── tokenizer_audit_report.md        ← Full 11-section analysis report
 ├── assets\
-│    └──tokenizer_audit_charts.png       ← Exported PNG charts
-│   
+│   └──tokenizer_audit_charts.png       ← Exported PNG charts
 ├── src\
 │   ├── run_tokenizer_audit.py           ← Main audit script
-│   └──plot_tokenizer_charts.py         ← Chart generation script
+│   └── plot_tokenizer_charts.py         ← Chart generation script
 │   
 └── README.md                            ← Project documentation
 ```
 
 ---
 
-## Setup
-1. Ensure Python 3.10+ is installed.
-2. Install required dependencies:
-   ```bash
-   pip install transformers tiktoken matplotlib numpy
-   ```
+## Setup & Running from Git Repository
 
----
+### 1. Clone the Repository
+```bash
+git clone https://github.com/Shrey-2828/Token_tax_audit.git
+cd tasks
+```
 
-## Run
-Execute the audit script to run tokenization across all sample texts and generate raw data:
+### 2. Install Prerequisites
+Ensure Python 3.10+ is installed, then install required dependencies:
+```bash
+pip install transformers tiktoken matplotlib numpy
+```
+
+### 3. Run the Audit Pipeline
+Execute the main audit script to process sample texts and generate metrics:
 ```bash
 python src/run_tokenizer_audit.py
 ```
+*(Outputs raw data to `data/tokenizer_audit_results.json`)*
 
-Generate the visualization charts (PNG):
+### 4. Generate Visualization Charts
+Generate high-resolution PNG :
 ```bash
 python src/plot_tokenizer_charts.py
 ```
+*(Outputs charts to `assets/`)*
+
+---
+
+## Detailed Documentation & Reports
+For deeper understanding, methodology, limitations, and future scope, refer to the complete analysis report:
+- **Report Path:** `report/tokenizer_audit_report.md`
 
 ---
 
