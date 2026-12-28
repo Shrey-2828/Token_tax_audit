@@ -1,0 +1,154 @@
+{
+  "English": {
+    "stats": {
+      "words": 42,
+      "chars": 290
+    },
+    "tokenizers": {
+      "GPT-4 (cl100k)": {
+        "num_tokens": 57,
+        "tokens_per_word": 1.3571428571428572,
+        "chars_per_token": 5.087719298245614,
+        "cost_per_million_words_usd": 6.7857142857142865
+      },
+      "GPT-4o (o200k)": {
+        "num_tokens": 57,
+        "tokens_per_word": 1.3571428571428572,
+        "chars_per_token": 5.087719298245614,
+        "cost_per_million_words_usd": 6.7857142857142865
+      },
+      "GPT-2": {
+        "num_tokens": 55,
+        "tokens_per_word": 1.3095238095238095,
+        "chars_per_token": 5.2727272727272725,
+        "cost_per_million_words_usd": 6.5476190476190474
+      },
+      "Qwen2.5": {
+        "num_tokens": 55,
+        "tokens_per_word": 1.3095238095238095,
+        "chars_per_token": 5.2727272727272725,
+        "cost_per_million_words_usd": 6.5476190476190474
+      },
+      "BERT-Multilingual": {
+        "num_tokens": 55,
+        "tokens_per_word": 1.3095238095238095,
+        "chars_per_token": 5.2727272727272725,
+        "cost_per_million_words_usd": 6.5476190476190474
+      }
+    }
+  },
+  "Hindi": {
+    "stats": {
+      "words": 56,
+      "chars": 301
+    },
+    "tokenizers": {
+      "GPT-4 (cl100k)": {
+        "num_tokens": 123,
+        "tokens_per_word": 2.1964285714285716,
+        "chars_per_token": 2.4471544715447155,
+        "cost_per_million_words_usd": 10.982142857142858
+      },
+      "GPT-4o (o200k)": {
+        "num_tokens": 123,
+        "tokens_per_word": 2.1964285714285716,
+        "chars_per_token": 2.4471544715447155,
+        "cost_per_million_words_usd": 10.982142857142858
+      },
+      "GPT-2": {
+        "num_tokens": 121,
+        "tokens_per_word": 2.1607142857142856,
+        "chars_per_token": 2.487603305785124,
+        "cost_per_million_words_usd": 10.803571428571427
+      },
+      "Qwen2.5": {
+        "num_tokens": 121,
+        "tokens_per_word": 2.1607142857142856,
+        "chars_per_token": 2.487603305785124,
+        "cost_per_million_words_usd": 10.803571428571427
+      },
+      "BERT-Multilingual": {
+        "num_tokens": 121,
+        "tokens_per_word": 2.1607142857142856,
+        "chars_per_token": 2.487603305785124,
+        "cost_per_million_words_usd": 10.803571428571427
+      }
+    }
+  },
+  "Gujarati": {
+    "stats": {
+      "words": 50,
+      "chars": 288
+    },
+    "tokenizers": {
+      "GPT-4 (cl100k)": {
+        "num_tokens": 166,
+        "tokens_per_word": 3.32,
+        "chars_per_token": 1.7349397590361446,
+        "cost_per_million_words_usd": 16.599999999999998
+      },
+      "GPT-4o (o200k)": {
+        "num_tokens": 166,
+        "tokens_per_word": 3.32,
+        "chars_per_token": 1.7349397590361446,
+        "cost_per_million_words_usd": 16.599999999999998
+      },
+      "GPT-2": {
+        "num_tokens": 164,
+        "tokens_per_word": 3.28,
+        "chars_per_token": 1.7560975609756098,
+        "cost_per_million_words_usd": 16.4
+      },
+      "Qwen2.5": {
+        "num_tokens": 164,
+        "tokens_per_word": 3.28,
+        "chars_per_token": 1.7560975609756098,
+        "cost_per_million_words_usd": 16.4
+      },
+      "BERT-Multilingual": {
+        "num_tokens": 164,
+        "tokens_per_word": 3.28,
+        "chars_per_token": 1.7560975609756098,
+        "cost_per_million_words_usd": 16.4
+      }
+    }
+  },
+  "Tamil": {
+    "stats": {
+      "words": 37,
+      "chars": 365
+    },
+    "tokenizers": {
+      "GPT-4 (cl100k)": {
+        "num_tokens": 160,
+        "tokens_per_word": 4.324324324324325,
+        "chars_per_token": 2.28125,
+        "cost_per_million_words_usd": 21.62162162162162
+      },
+      "GPT-4o (o200k)": {
+        "num_tokens": 160,
+        "tokens_per_word": 4.324324324324325,
+        "chars_per_token": 2.28125,
+        "cost_per_million_words_usd": 21.62162162162162
+      },
+      "GPT-2": {
+        "num_tokens": 158,
+        "tokens_per_word": 4.27027027027027,
+        "chars_per_token": 2.310126582278481,
+        "cost_per_million_words_usd": 21.35135135135135
+      },
+      "Qwen2.5": {
+        "num_tokens": 158,
+        "tokens_per_word": 4.27027027027027,
+        "chars_per_token": 2.310126582278481,
+        "cost_per_million_words_usd": 21.35135135135135
+      },
+      "BERT-Multilingual": {
+        "num_tokens": 158,
+        "tokens_per_word": 4.27027027027027,
+        "chars_per_token": 2.310126582278481,
+        "cost_per_million_words_usd": 21.35135135135135
+      }
+    }
+  }
+}
